@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Gap Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Skill Gap Visualizer</h1>
+        <button id="themeBtn" onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+
+        <select id="role">
+            <option value="">Select Role</option>
+        
+            <option value="frontend">
+                Frontend Developer
+            </option>
+        
+            <option value="backend">
+                Backend Developer
+            </option>
+        
+            <option value="fullstack">
+                Full Stack Developer
+            </option>
+        
+            <option value="aiml">
+                AI/ML Engineer
+            </option>
+        
+            <option value="dataanalyst">
+                Data Analyst
+            </option>
+        </select>
+        <br><br>
+
+        <textarea
+            id="skills"
+            placeholder="Enter skills separated by commas">
+        </textarea>
+
+        <br><br>
+
+        <button onclick="analyzeSkills()">
+            Analyze My Skills
+        </button>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div id="result"></div>
+        <h2 style="margin-top:30px;">
+            📜 Analysis History
+        </h2>
+        
+        <button onclick="clearHistory()">
+            🗑 Clear History
+        </button>
+        
+        <div id="history"></div>
+        <footer>
+            Built by Theja ❤️ | Skill Gap Visualizer 2026
+        </footer>
+        
+
+
+    </div>
+
+    <script src="script.js"></script>
+    
+
+</body>
+</html>
